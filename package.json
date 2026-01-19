@@ -1,0 +1,20 @@
+{
+	"name": "bun-powertools-event-handler",
+	"type": "module",
+	"private": true,
+	"dependencies": {
+		"@aws-lambda-powertools/event-handler": "latest"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "latest",
+		"@types/aws-lambda": "latest",
+		"@types/bun": "latest",
+		"@types/node": "latest",
+		"aws-cdk": "latest",
+		"aws-cdk-lib": "latest",
+		"esbuild": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}

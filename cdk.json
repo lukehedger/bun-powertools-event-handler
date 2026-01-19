@@ -1,0 +1,6 @@
+{
+	"app": "bun cdk/app",
+	"watch": {
+		"include": ["cdk/*", "services/*"]
+	}
+}
